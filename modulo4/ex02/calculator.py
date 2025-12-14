@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+sc = input("Me dê o primeiro número: ")
+n1 = int(sc)
+sc = input("Me dê o segundo número: ")
+n2 = int(sc)
+print("Obrigado!")
+print(str(n1) + " + " + str(n2) + " = " + str(int(n1+n2)))
+print(str(n1) + " - " + str(n2) + " = " + str(int(n1-n2)))
+print(str(n1) + " / " + str(n2) + " = " + str(int(n1/n2)))
+print(str(n1) + " * " + str(n2) + " = " + str(int(n1*n2)))
